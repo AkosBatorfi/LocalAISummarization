@@ -7,7 +7,7 @@ Playing around with LM Studio and python using the OpenAI library to retrieve an
 - Install LM Studio
 - Download whichever model (I used Granite Tiny 4B from IBM)
 - Start the LM Studio server with the model
-- Clone this repo with ```git clone https://repo_wherever_it_is```
+- Clone this repo with ```git clone https://github.com/AkosBatorfi/LocalAISummarization```
 - Create a python venv ```python -m venv yournewvirtualenv```
 - Activate the virtual env (on Windows) ```yournewvirtualenv\Scripts\activate```
 - From a command prompt, run ```pip install -r requirements.txt```
